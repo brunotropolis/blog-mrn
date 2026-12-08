@@ -1,4 +1,4 @@
-# Blog do Manual do Recém-Nascido
+# Blog da Day (Manual do Recém-Nascido)
 
 > Artigos de Dayane dos Anjos (Day), consultora de sono, amamentação e cuidados com o bebê, criadora do Manual do Recém-Nascido (mais de 30 mil alunas, 817 mil inscritos no YouTube). Conteúdo em português do Brasil, alinhado à SBP, ao Ministério da Saúde e à OMS. Educativo, não substitui o pediatra.
 
@@ -36,5 +36,5 @@
 
 ## Sobre
 
-- [Sobre a Day](https://manualdorecemnascido.com.br/blog/sobre-a-day/): quem é a autora.
+- [Quem escreve](https://manualdorecemnascido.com.br/blog/sobre-a-day/)
 - [Versão completa em texto](https://manualdorecemnascido.com.br/blog/llms-full.txt)
